@@ -26,6 +26,7 @@ Eliminate manual spreadsheet errors when abstracting commercial leases, challeng
    - `cre_calculate_underwriting_metrics` — Calculates NOI, Cap Rate, DSCR, Cash-on-Cash, Debt Yield, and risk tier.
    - `cre_market_valuation_comps` — Direct capitalization valuation comps.
    - `cre_underwrite_retirement_exit` — Compares Outright Taxable Sale vs. IRC Sec. 453 Installment Sale vs. 1031-DST vs. Sec. 1014 Step-Up.
+   - `cre_executed_lease_benchmarks` — Benchmarks proposed lease clauses against SEC EDGAR executed commercial leases with cited filings.
 
 ## Phase 3: Executive Memo & Portfolio Vault Boundary
 
