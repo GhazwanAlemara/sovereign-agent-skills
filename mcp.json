@@ -48,6 +48,11 @@
         "Authorization": "Bearer ${GN0E_API_KEY}"
       },
       "description": "Scope 3 cloud compute, flight, and freight carbon accounting plus UN CER offset quoting (https://www.gn0e.com)"
+    },
+    "oncocite": {
+      "type": "streamableHttp",
+      "url": "https://oncocite.com/.well-known/mcp.json",
+      "description": "Cited oncology clinical trial benchmarks extracted from posted ClinicalTrials.gov results (https://oncocite.com)"
     }
   }
 }
